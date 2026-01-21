@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portfolio of Abdalrahman Manar Ferwana - A passionate student developer from Gaza learning programming and technology.">
+    <title>Abdalrahman Manar Ferwana | Student Developer</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Inter:wght@300;400;500;600;700&family=Outfit:wght@500;700&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body class="dark-mode"> <!-- Default to dark mode -->
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#hero" class="logo">AMF<span class="dot">.</span></a>
+            <div class="nav-links">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="nav-link btn-featured">Contact Me</a>
+                <button id="theme-toggle" aria-label="Toggle Dark Mode">
+                    <i data-feather="sun" class="sun-icon"></i>
+                    <i data-feather="moon" class="moon-icon"></i>
+                </button>
+            </div>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#services">Services</a>
+        <a href="#contact">Contact Me</a>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="container hero-content fade-in-up">
+            <span class="greeting">Hello, I'm</span>
+            <h1 class="hero-name">Abdalrahman Manar Ferwana</h1>
+            <h2 class="hero-role">Student <span class="divider">|</span> Learning Programming <span
+                    class="divider">|</span> Gaza 🇵🇸</h2>
+            <p class="hero-intro">
+                I'm 15-year-old student passionate about programming and technology, learning early to build a strong
+                future.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projects" class="btn btn-primary">View Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact Me</a>
+            </div>
+        </div>
+        <div class="hero-background-elements">
+            <!-- Decorative abstract shapes created via CSS -->
+            <div class="circle circle-1"></div>
+            <div class="circle circle-2"></div>
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about" class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="about-image-wrapper fade-in-left">
+                    <div class="about-image">
+                        <img src="images/me.jpg" alt="My personal photo">
+                    </div>
+
+                </div>
+                <div class="about-text fade-in-right">
+                    <p>
+                        I am a 15-year-old student from Gaza, currently in Grade 10. I enjoy exploring programming and
+                        technology, organizing and working with computers.
+                    </p>
+                    <p>
+                        I strongly believe that learning early and consistently is the foundation for creating
+                        meaningful impact and preparing for a successful future in the digital world.
+                    </p>
+                    <div class="info-items">
+                        <div class="info-item">
+                            <span class="label">Location:</span>
+                            <span class="value">Gaza, Palestine</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="label">Status:</span>
+                            <span class="value">Open to Learning</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">My Skills</h2>
+            <div class="skills-grid">
+                <!-- Computer Basics -->
+                <div class="skill-card fade-in-up">
+                    <div class="icon-box">
+                        <i data-feather="monitor"></i>
+                    </div>
+                    <h3>Computer Basics</h3>
+                    <p>Using laptops and technology efficiently to solve problems and manage tasks.</p>
+                </div>
+                <!-- Organization & Teaching -->
+                <div class="skill-card fade-in-up delay-100">
+                    <div class="icon-box">
+                        <i data-feather="users"></i>
+                    </div>
+                    <h3>Organization & Teaching</h3>
+                    <p>Helping others understand basic concepts and organizing learning materials.</p>
+                </div>
+                <!-- Online Learning -->
+                <div class="skill-card fade-in-up delay-200">
+                    <div class="icon-box">
+                        <i data-feather="globe"></i>
+                    </div>
+                    <h3>Online Learning</h3>
+                    <p>Mastery of Microsoft Teams and digital learning tools for remote education.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <!-- Projects / Focus Section -->
+    <section id="projects" class="section">
+        <div class="container">
+            <h2 class="section-title">Current Focus</h2>
+            <p class="section-subtitle">What I am currently learning and building</p>
+            <div class="projects-grid">
+                <!-- Focus 1 -->
+                <div class="project-card fade-in-up">
+                    <div class="project-icon">
+                        <i data-feather="layout"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Web Development</h3>
+                        <p class="project-desc">Building responsive websites using HTML, CSS, and JavaScript.
+                            Understanding layout, design, and user experience.</p>
+                        <div class="project-tech">
+                            <span>HTML5</span>
+                            <span>CSS3</span>
+                            <span>Vanilla JS</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Focus 2 -->
+                <div class="project-card fade-in-up delay-100">
+                    <div class="project-icon">
+                        <i data-feather="code"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Programming Basics</h3>
+                        <p class="project-desc">Mastering the fundamentals of logic, algorithms, and problem-solving to
+                            build a strong foundation.</p>
+                        <div class="project-tech">
+                            <span>Logic</span>
+                            <span>Algorithms</span>
+                            <span>Problem Solving</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Focus 3 -->
+                <div class="project-card fade-in-up delay-200">
+                    <div class="project-icon">
+                        <i data-feather="tool"></i>
+                    </div>
+                    <div class="project-content">
+                        <h3>Future Tools</h3>
+                        <p class="project-desc">Exploring developer tools and environments to prepare for larger, more
+                            complex projects in the future.</p>
+                        <div class="project-tech">
+                            <span>VS Code</span>
+                            <span>Git</span>
+                            <span>Command Line</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section bg-alt">
+        <div class="container">
+            <h2 class="section-title">Experience</h2>
+            <div class="timeline">
+                <!-- Experience Item 1 -->
+                <div class="timeline-item left fade-in-up">
+                    <div class="timeline-content">
+                        <div class="date">Current</div>
+                        <h3>Self-Learning Projects</h3>
+                        <h4>Personal</h4>
+                        <p>Practicing programming fundamentals and exploring various software tools to build a strong
+                            technical foundation.</p>
+                    </div>
+                </div>
+                <!-- Experience Item 2 -->
+                <div class="timeline-item right fade-in-up delay-100">
+                    <div class="timeline-content">
+                        <div class="date">Ongoing</div>
+                        <h3>Teaching & Organizing</h3>
+                        <h4>School Activities</h4>
+                        <p>Guiding classmates in computer basics and organizing small learning sessions to foster a
+                            collaborative environment.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="section">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <div class="services-grid">
+                <div class="service-card fade-in-up">
+                    <h3>Learning Support</h3>
+                    <p>Providing basic programming guidance and tech support for peers.</p>
+                </div>
+                <div class="service-card fade-in-up delay-100">
+                    <h3>Organization Assistance</h3>
+                    <p>Helping structure educational materials and study schedules.</p>
+                </div>
+                <div class="service-card fade-in-up delay-200">
+                    <h3>Personal Development</h3>
+                    <p>Developing personal projects and tools (Upcoming Service).</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career Objective -->
+    <section id="objective" class="section bg-gradient">
+        <div class="container text-center fade-in-up">
+            <h2 class="objective-heading">Why did you create this website?</h2>
+            <p class="objective-text">
+                "I built this website, which is for my future work, with the goal of learning how to use it. So, I built
+                it to learn, not to get a job."
+            </p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <div class="container text-center">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">Reach out for collaborations or just to say hi!</p>
+
+            <div class="contact-cards-grid">
+                <!-- WhatsApp -->
+                <a href="https://wa.me/972598806676" target="_blank" class="contact-card fade-in-up">
+                    <div class="card-icon">
+                        <i data-feather="message-circle"></i>
+                    </div>
+                    <h3>WhatsApp</h3>
+                    <p>Chat directly</p>
+                </a>
+
+                <!-- Instagram -->
+                <a href="https://instagram.com/abood_m_ferwana" target="_blank"
+                    class="contact-card fade-in-up delay-100">
+                    <div class="card-icon">
+                        <i data-feather="instagram"></i>
+                    </div>
+                    <h3>Instagram</h3>
+                    <p>Follow my journey</p>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:itsaboodmanar@gmail.com" class="contact-card fade-in-up delay-200">
+                    <div class="card-icon">
+                        <i data-feather="mail"></i>
+                    </div>
+                    <h3>Email</h3>
+                    <p>Send me a message</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-logo">
+                <a href="#hero">AMF<span class="dot">.</span></a>
+            </div>
+            <p class="copyright">
+                &copy; 2026 Abdalrahman Manar Ferwana. All rights reserved.
+            </p>
+            <a href="#hero" class="back-to-top" aria-label="Back to Top">
+                <i data-feather="arrow-up"></i>
+            </a>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/script.js"></script>
+    <script>
+        feather.replace();
+    </script>
+</body>
+
+</html>
